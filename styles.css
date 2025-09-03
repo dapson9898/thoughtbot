@@ -1,0 +1,295 @@
+*{
+    font-family: "Jet Brains", "Monaco", "Consolas", "Lucida Console", monospace;
+    background-color: #201313;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 0 10px 0;
+    padding: 10px 50px;
+    font-weight: bold;
+    height: 80px;
+    width: 100%;
+    margin-bottom: 1px solid red;
+}
+nav div h1{
+    font-size: 38px;
+}
+nav div.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+nav ul{
+    cursor: pointer;
+    display: flex;
+}
+nav ul li{
+    display: inline-block;
+    margin: 0 15px;
+    font-size: 22px;
+}
+nav ul li:hover{
+    color: #ffc726;
+    text-decoration: underline;
+}
+nav div.btn{
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    width: 308px;
+    height: 70px;
+    padding: 2px;
+    border: 2px solid transparent;
+}
+nav div.btn:hover{
+    border: 2px solid red;
+    border-radius: 35px;
+    cursor: pointer;
+}
+nav div button{
+    cursor: pointer;
+    width: 300px;
+    height: 60px;
+    border-radius: 30px;
+    border: none;
+    background-color: red;
+    font-weight: bold;
+    font-size: 24px;
+}
+section.one{
+    padding-top: 100px ;
+}
+section.two{
+    width: 60%;
+    margin: 0 auto;
+    border-bottom: 2px solid #7b6e68;
+    padding: 50px 0;
+}
+section.two h1{
+    font-size: 60px;
+    font-weight: 900;
+    width: 100%;
+    margin: 50px 0;
+}
+section.two p{
+    font-size: 32px;
+    letter-spacing: 1px;
+    width: 80%;
+}
+section.two p a{
+    color: #ffc726;
+    text-decoration: underline;
+}
+section.two p a:hover{
+    text-decoration: none;
+    cursor: pointer;
+}
+section.three{
+    width: 60%;
+    margin: 50px auto 0 auto;
+    padding: 10px 0;
+}
+section.three a button{
+    padding: 5px 30px;
+    height: 60px;
+    border-radius: 30px;
+    font-size: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-right: 15px;
+}
+section.three a button.full{
+    background-color: #f0ad20;
+    color: #000;
+}
+section.three a button.empty{
+    border: 2px solid gray;
+}
+section.three a button.empty:hover{
+    background-color: #f0ad20;
+    color: #000;
+}
+section.three a{
+    height: 60px;
+    font-size: 24px;
+    font-weight: bold;
+}
+section.three a:hover{
+    color: #f0ad20;
+    text-decoration: none;
+}
+section.four{
+    width: 60%;
+    margin: 0 auto;
+    padding: 50px 0 0 0;
+}
+section.four article{
+    margin: 50px auto 0 auto;
+}
+section.four h2 a{
+    font-size: 40px;
+}
+section.four p{
+    font-size: 24px;
+    width: 90%;
+    line-height: 40px;
+}
+section.four p a{
+    color: #f0ad20;
+    font-weight: bold;
+    cursor: pointer;
+}
+section.four p.big a{
+    text-transform: uppercase;
+    color: #fff;
+    text-decoration: none;
+}
+section.four p.big a:hover{
+    color: #ffc726;
+    text-decoration: underline;
+}
+section.five{
+    width: 60%;
+    margin: 0 auto;
+    padding: 50px 0 0px 0;
+}
+section.five form{
+    width: 100%;
+    background-color: #2f1c1c;
+    padding: 20px 50px;
+    border: none;
+}
+section.five form h2{
+    font-size: 48px;
+    font-weight: 900;
+    width: 90%;
+    margin: 40px 0;
+    background-color: transparent;
+}
+section.five form label{
+    display: block;
+    font-size: 20px;
+    background-color: transparent;
+    color: gray;
+    font-weight: bold;
+}
+section.five form div{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: transparent;
+}
+section.five form div input:first-of-type{
+    width: 75%;
+    height: 60px;
+    margin: 20px 0;
+    font-size: 24px;
+    padding: auto 20px;
+    border: transparent;
+    border-bottom: 2px solid gray;
+}
+section.five form div input:last-of-type{
+    width: 20%;
+    height: 60px;
+    font-size: 24px;
+    font-weight: bold;
+    border-radius: 30px;
+    background-color: red;
+}
+section.five div{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 50px;
+    font-size: 20px;
+}
+section.five div a{
+    text-decoration: none;
+    color: #ffc726;
+}
+section.slider{
+    width: 100%;
+    margin: 50px auto;
+    padding-bottom: 100px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    font-size: 24px;
+    border-bottom: 2px solid #2d1b1b;
+}
+section.slider .active{
+    color: #f0ad20;
+    text-decoration: none;
+}
+section.slider a:hover{
+    color: #f0ad20;
+}
+footer{
+    min-height: 50vh;
+    padding: 50px 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+footer .up, footer .down{
+    display: flex;
+    width: 100%;
+}
+footer .up .left{
+    width: 50%;
+    display: flex;
+}
+footer .up .left img{
+    width: 50px;
+    height: 80px;
+    position: relative;
+    top: -20px;
+}
+footer .up .left h1{
+    font-size: 56px;
+}
+footer .up .right{
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 22px;
+    line-height: 40px;
+}
+footer .up .right ul{
+    list-style: none;
+}
+footer .up .right ul li a:hover{
+    color: #f0ad20;
+    text-decoration: none; 
+}
+footer .down .left{
+    width: 50%;
+}
+footer .down .left p{
+    width: 70%;
+    color: grey;
+    line-height: 25px;
+    font-weight: bold;
+}
+footer .down .right{
+    width: 50%;
+}
+footer .down .right p{
+    color: gray;
+    line-height: 25px;
+    font-weight: bold;
+}
+footer .down .right p a{
+    color: grey;
+}
+footer .down .right p a:hover{
+    text-decoration: none;
+}
